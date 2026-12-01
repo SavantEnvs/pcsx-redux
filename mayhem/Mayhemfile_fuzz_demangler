@@ -1,0 +1,9 @@
+project: savantenvs/pcsx-redux
+target: fuzz-demangler
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-demangler/testsuite
+cmds:
+  - cmd: /mayhem/bins/mayhem/fuzz_demangler
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,9 @@
+project: savantenvs/pcsx-redux
+target: fuzz-ppf
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-ppf/testsuite
+cmds:
+  - cmd: /mayhem/bins/mayhem/fuzz_ppf
+    libfuzzer: true
+    timeout: 5

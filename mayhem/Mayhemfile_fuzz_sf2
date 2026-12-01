@@ -1,0 +1,9 @@
+project: savantenvs/pcsx-redux
+target: fuzz-sf2
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-sf2/testsuite
+cmds:
+  - cmd: /mayhem/bins/mayhem/fuzz_sf2
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,9 @@
+project: savantenvs/pcsx-redux
+target: fuzz-midi
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-midi/testsuite
+cmds:
+  - cmd: /mayhem/bins/mayhem/fuzz_midi
+    libfuzzer: true
+    timeout: 5

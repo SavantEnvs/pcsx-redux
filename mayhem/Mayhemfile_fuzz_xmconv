@@ -1,0 +1,9 @@
+project: savantenvs/pcsx-redux
+target: fuzz-xmconv
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-xmconv/testsuite
+cmds:
+  - cmd: /mayhem/bins/mayhem/fuzz_xmconv
+    libfuzzer: true
+    timeout: 5

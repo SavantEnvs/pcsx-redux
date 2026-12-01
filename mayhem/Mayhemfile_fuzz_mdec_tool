@@ -1,0 +1,9 @@
+project: savantenvs/pcsx-redux
+target: fuzz-mdec-tool
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-mdec-tool/testsuite
+cmds:
+  - cmd: /mayhem/bins/mayhem/fuzz_mdec_tool
+    libfuzzer: true
+    timeout: 5
